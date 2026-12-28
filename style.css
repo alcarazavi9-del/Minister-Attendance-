@@ -1,0 +1,197 @@
+
+/* MUSICAL THEME - MINISTER ATTENDANCE SYSTEM */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #090b24, #17133d, #28154c);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #f5d982;
+    font-size: 30px;
+    margin: 20px 0 10px;
+    letter-spacing: 1px;
+}
+
+h1::before {
+    content: "♫ ";
+}
+
+h1::after {
+    content: " ♬";
+}
+
+h2 {
+    color: #e8c96e;
+    margin-bottom: 15px;
+}
+
+p {
+    margin: 8px 0;
+}
+
+#clock, #date {
+    text-align: center;
+    color: #d9c9ff;
+    font-weight: bold;
+}
+
+#clock {
+    font-size: 32px;
+}
+
+#date {
+    font-size: 16px;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(232, 201, 110, 0.35);
+    border-radius: 16px;
+    padding: 22px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    overflow-x: auto;
+}
+
+header p {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #7866a8;
+    border-radius: 8px;
+    background: #171532;
+    color: white;
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: #aaa1c8;
+}
+
+input:focus {
+    outline: 2px solid #e8c96e;
+}
+
+button {
+    background: linear-gradient(135deg, #7552b5, #49317d);
+    color: white;
+    border: 1px solid #a58ad8;
+    padding: 12px 20px;
+    margin: 6px 4px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #9875d5, #684a9d);
+    transform: translateY(-2px);
+}
+
+.delete-button {
+    background: #a83250;
+    border: 1px solid #e17b91;
+}
+
+.delete-button:hover {
+    background: #d04463;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #49317d;
+    color: #f5d982;
+    padding: 13px 8px;
+}
+
+td {
+    padding: 12px 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    text-align: center;
+}
+
+tr:hover {
+    background: rgba(255,255,255,0.07);
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#message {
+    color: #f5d982;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+#ministerCount {
+    color: #d9c9ff;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+body::before {
+    content: "♪  ♫  ♬";
+    display: block;
+    text-align: center;
+    color: rgba(245, 217, 130, 0.35);
+    font-size: 28px;
+    letter-spacing: 18px;
+    margin: 10px 0;
+}
+
+footer {
+    text-align: center;
+    color: #d9c9ff;
+    margin: 25px 0 10px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 9px 5px;
+    }
+
+    button {
+        padding: 10px 13px;
+    }
+}

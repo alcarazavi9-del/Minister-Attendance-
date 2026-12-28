@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minister Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Minister Attendance</h1>
+    <p>Minister Attendance Monitoring System</p>
+</header>
+
+<main>
+
+    <!-- CLOCK -->
+    <section class="clock-card">
+        <h2>Current Date & Time</h2>
+        <h1 id="clock">Loading...</h1>
+        <p id="date"></p>
+    </section>
+
+    <!-- REGISTER MINISTER -->
+    <section class="card">
+        <h2>Register Minister</h2>
+
+        <input id="studentName" placeholder="Minister Name">
+        <input id="studentID" placeholder="Minister ID">
+        <input id="fingerprintID" placeholder="Fingerprint ID">
+
+        <button onclick="registerStudent()">Register Minister</button>
+    </section>
+
+    <!-- REGISTERED MINISTERS -->
+    <section class="card">
+        <h2>Registered Ministers</h2>
+
+        <p id="ministerCount">Total Ministers: 0</p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Minister ID</th>
+                        <th>Fingerprint ID</th>
+                        <th>Edit</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="ministerList"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- RECORD ATTENDANCE -->
+    <section class="card">
+        <h2>Record Attendance</h2>
+
+        <input id="scanID" placeholder="Enter Fingerprint ID">
+
+        <button onclick="recordAttendance('Time In')">Time In</button>
+        <button onclick="recordAttendance('Time Out')">Time Out</button>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- ATTENDANCE RECORDS -->
+    <section class="card">
+        <h2>Minister Attendance Records</h2>
+
+        <input
+            id="searchAttendance"
+            placeholder="Search attendance..."
+            oninput="searchAttendance()"
+        >
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>ID</th>
+                        <th>Date</th>
+                        <th>Time In</th>
+                        <th>Time Out</th>
+                        <th>Status</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="attendanceList"></tbody>
+            </table>
+        </div>
+
+        <button onclick="exportCSV()">Export Attendance CSV</button>
+    </section>
+
+</main>
+
+<footer>
+    Minister Attendance Monitoring System © 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
